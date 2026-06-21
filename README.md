@@ -1,4 +1,4 @@
-# Hi, I'm Mahi 👋
+# Hi, I'm Maheshwar Bonagari 👋
 
 **Senior MI & BI Analyst** based in Leeds, UK — turning data into decisions across retail and regulated banking.
 
